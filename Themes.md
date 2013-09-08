@@ -1,5 +1,3 @@
-# Themes
-
 ![okaidia](https://raw.github.com/tulios/json-viewer/master/extension/src/assets/image_themes/okaidia.png)
 ![coy](https://raw.github.com/tulios/json-viewer/master/extension/src/assets/image_themes/coy.png)
 ![tomorrow](https://raw.github.com/tulios/json-viewer/master/extension/src/assets/image_themes/tomorrow.png)
