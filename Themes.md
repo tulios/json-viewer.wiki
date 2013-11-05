@@ -5,5 +5,6 @@
 ![funky](https://raw.github.com/tulios/json-viewer/master/extension/src/assets/image_themes/funky.png)
 ![default](https://raw.github.com/tulios/json-viewer/master/extension/src/assets/image_themes/default.png)
 ![dark](https://raw.github.com/tulios/json-viewer/master/extension/src/assets/image_themes/dark.png)
+![jellybeans](https://raw.github.com/tulios/json-viewer/master/extension/src/assets/image_themes/jellybeans.png)
 
 [Chrome Web Store](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh)
